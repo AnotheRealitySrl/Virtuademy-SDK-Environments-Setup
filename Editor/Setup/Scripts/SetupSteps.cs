@@ -332,9 +332,9 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
         /// <summary>The folder of the project's C# scripts, which the interpreter runs (HotUpdateSetupper's hot-update folder).</summary>
         internal const string environment_scripts_folder = "Assets/VirtuademyEnvironmentScripts";
 
-        /// <summary>Where to update the Visual Scripting library by hand: the menu moved under Advanced in 2026.7.</summary>
+        /// <summary>Where to update the Visual Scripting library by hand: the menu moved under Advanced in 2027.1.</summary>
         internal const string UpdateLibraryByHand =
-            "Update the library by hand: Virtuademy > Advanced > Update Visual Scripting library (Virtuademy > Update VS Library before 2026.7).";
+            "Update the library by hand: Virtuademy > Advanced > Update Visual Scripting library (Virtuademy > Update VS Library before 2027.1).";
 
         /// <summary>Whether HybridCLR is in Packages/manifest.json: the interpreter for C# scripts is part of the project.</summary>
         internal static bool InterpreterInManifest()
@@ -673,7 +673,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
 
         /// <summary>
         /// The SDK's <b>Virtuademy ▸ Advanced ▸ Update Visual Scripting library</b> menu item (<b>Virtuademy ▸ Update VS Library</b>
-        /// before 2026.7): <c>VisualScriptingSetupEditor.Setup()</c>,
+        /// before 2027.1): <c>VisualScriptingSetupEditor.Setup()</c>,
         /// by reflection like <see cref="ConfigureAddressables"/>. It marks Visual Scripting as used,
         /// resets Visual Scripting's type options to its defaults, adds every type that the project's
         /// <c>VisualScriptingCustomTypeCollector</c> assets list (and their namespaces to the assembly

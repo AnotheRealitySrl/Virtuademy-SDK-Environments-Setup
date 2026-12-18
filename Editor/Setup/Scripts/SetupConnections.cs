@@ -118,7 +118,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
             Type bridge = FindBridge();
             if (bridge == null)
             {
-                why = "The SDK's connection support is not installed (it needs Virtuademy 2026.7 or later).";
+                why = "The SDK's connection support is not installed (it needs Virtuademy 2027.1 or later).";
                 return false;
             }
 

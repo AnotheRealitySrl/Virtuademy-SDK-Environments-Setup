@@ -53,7 +53,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
     /// (with <c>-vdAllowScriptRemoval</c> when the project has C# scripts).</item>
     /// <item><c>addressables</c>: the Addressables management window's "Fix Addressables
     /// configurations" button.</item>
-    /// <item><c>vslibrary</c>: the SDK's <b>Virtuademy ▸ Advanced ▸ Update Visual Scripting library</b> menu (<b>Update VS Library</b> before 2026.7),
+    /// <item><c>vslibrary</c>: the SDK's <b>Virtuademy ▸ Advanced ▸ Update Visual Scripting library</b> menu (<b>Update VS Library</b> before 2027.1),
     /// only when the library lacks the SDK's types. <b>Opt-in</b>, not a default step.</item>
     /// <item><c>tmp</c>: TextMesh Pro's Essential Resources, when they are missing. <b>Opt-in</b>. The import
     /// ends after the launch's method returns, so the editor stays open until it is done (no <c>-quit</c>).</item>
