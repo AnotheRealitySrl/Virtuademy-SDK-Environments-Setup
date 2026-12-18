@@ -17,7 +17,7 @@ All notable changes to `com.anotherealitysrl.virtuademy-sdk-environments-setup`.
     says that an organization with a Back Office of its own downloads the file from there: the page asks for no address), lists the connections of this computer (organization, environment, platform version,
     account, a warning when the app is not one environments can be published to) with **Log in** and **Log out**, and **Add an
     organization** imports the file from the Back Office and logs in. The connections are the SDK's, so the page reaches them
-    through the SDK's `SetupBridge` by reflection (SDK 2026.7.0 on); without it the list is read from the SDK's status file and
+    through the SDK's `SetupBridge` by reflection (SDK 2027.1.0 on); without it the list is read from the SDK's status file and
     the page says what is not available. On a project that has no SDK yet, **Choose the file...** and **Log in** first offer to install
     just SDK-Core and what it needs; after Unity has recompiled, the file picker or the login opens by itself, so the file is chosen
     once. Organizations show their name alone; a sandbox or prep connection carries a coloured chip (blue Sandbox, orange Prep), as
@@ -93,8 +93,8 @@ All notable changes to `com.anotherealitysrl.virtuademy-sdk-environments-setup`.
   documented, and cleared once the run has installed the SDK. A `setup-run.json` of another `Format` is ignored.
 - **The Virtuademy menu is ordered for creators.** **Setup project** (priority 0) and **Readme** (2) sit with the SDK's **Publish
   Environments** (1) at the top; the SDK's **Update routines** and **Advanced** submenus follow, each after a separator. **All setup
-  checks** is in Advanced (40), beside the SDK's Visual Scripting library update, which moved there in 2026.7. The Readme's list of
-  menu entries and the setup's messages name the new places, and say the old one for an SDK before 2026.7.
+  checks** is in Advanced (40), beside the SDK's Visual Scripting library update, which moved there in 2027.1. The Readme's list of
+  menu entries and the setup's messages name the new places, and say the old one for an SDK before 2027.1.
 - **Smaller.** *All setup checks* is refused while a run is going. The Run, Connection and Summary pages no longer come back empty
   after a domain reload: the signature of what they last drew, carried across the reload with the window's other private fields, is
   reset when the pages are built again. A step skipped because it had nothing to do is green on the Run page ("Not needed: ..."). The Summary

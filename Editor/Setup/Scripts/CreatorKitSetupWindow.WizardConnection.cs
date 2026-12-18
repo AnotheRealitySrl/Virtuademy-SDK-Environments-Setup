@@ -33,7 +33,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
         internal const string sdk_core_package_name = "com.anotherealitysrl.virtuademy-sdk-core";
 
         // The first platform version whose SDK-Core has the setup bridge.
-        private const string first_connections_version = "2026.7.0";
+        private const string first_connections_version = "2027.1.0";
 
         private const double connections_refresh_seconds = 3;
         private static readonly TimeSpan pending_connection_lifetime = TimeSpan.FromMinutes(30);
@@ -117,7 +117,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
         private static string NormalizedVersion(string version) => (version ?? string.Empty).Trim().TrimStart('v', 'V').ToLowerInvariant();
 
         /// <summary>
-        /// The newest release of the registry that has the SDK's connection support (2026.7.0 on) for this editor, or the development version
+        /// The newest release of the registry that has the SDK's connection support (2027.1.0 on) for this editor, or the development version
         /// when its toggle is on and no release has it. Only SDK-Core is installed from it, with what it needs.
         /// </summary>
         private bool FindSdkCoreEntry(out PackageRegistry entry, out PackageDefinition core)

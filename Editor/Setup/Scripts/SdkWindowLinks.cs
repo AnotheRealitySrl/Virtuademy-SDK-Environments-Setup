@@ -49,7 +49,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
             "In the Back Office, open a World you may upload environments to and press Download SDK Environments Config. ";
 
         // Where a person imports the configuration file from the Back Office and logs in.
-        //  - 2026.7.0 on: Publish Environments, one connection at a time.
+        //  - 2027.1.0 on: Publish Environments, one connection at a time.
         //  - before it: Available Tenants (named Show available tenants before 2026-10-07).
         //  - before that: the Addressables management window, under three roots over time.
         private static readonly SdkWindowLink[] connection_windows =

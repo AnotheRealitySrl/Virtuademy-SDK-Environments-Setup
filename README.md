@@ -46,18 +46,18 @@ set up. A 500 ms poll keeps the page shown honest (a login finished in the brows
   logged in", a warning when the app's `platform` is not `CreatorKit`) with Log in / Log out, and "Add an organization" (choose the
   file, import it, log in to the first connection it brought). It is optional at every point: **Connect later** is always there.
   The connections are the SDK's, kept in one store per user, and this package cannot reference the SDK, so `SetupConnections` calls
-  `Virtuademy.SDK.TenantConfiguration.Editor.SetupBridge` (SDK-Core, 2026.7.0 on) by name, through reflection, with strings in and out
+  `Virtuademy.SDK.TenantConfiguration.Editor.SetupBridge` (SDK-Core, 2027.1.0 on) by name, through reflection, with strings in and out
   (`SetupBridge.Version` must be 1; another number is "not available" until this code is updated). Without it the rows come from
   `%USERPROFILE%\.virtuademy\sdk\status.json`, which has no secret, and the page says what is not available. When the project has
   no SDK, **Choose the file...** and **Log in** first ask to install it (a dialog, "Install and continue"), then write just SDK-Core of
-  the newest registry entry that has it for this editor (2026.7.0 or later; the development version in development mode, which the
+  the newest registry entry that has it for this editor (2027.1.0 or later; the development version in development mode, which the
   page points to while no release has it) and what it needs into the manifest, and keep the action in `setup.json`
   (`pendingConnection`: `choose-file`, or `login` with the connection's key). The window goes on with it after the domain reload,
   once no setup run is going: it opens the file picker (so the file is chosen once, after the install) or the login, and drops the
   action after 30 minutes. The action is saved only after the manifest was written; when SDK-Core is still not registered after a minute
   and the Package Manager is idle (a `Client.List` request answers), the action is dropped with a message. The packages it wrote are
   listed in `preparedPackages`, which `SetupSteps.InstallSdk` does not take for "a project at another version" and which the run clears
-  once it has installed the SDK. A project whose SDK predates 2026.7.0 is told to change the version.
+  once it has installed the SDK. A project whose SDK predates 2027.1.0 is told to change the version.
 - **Choices** (`WizardChoices.cs`): the Virtuademy version and Visual Scripting only or with C#; **Next** opens the Summary. Only the entries that have
   `virtuademy-sdk-environments` are offered (2026.6 on: the engine cannot install an older one). The default is the platform
   version the computer's connections agree on, when the registry lists it ("<version> · <tenant>'s version (recommended)"), else the
@@ -184,7 +184,7 @@ the SDK compiles against.
 | `resolve` | **Re-resolve packages from git**, only for the packages whose tag or branch moved | yes |
 | `interpreter` | **Install interpreter**; with `-vdSetupScripting vs`, removes it (`-vdAllowScriptRemoval` when there are C# scripts) | yes |
 | `addressables` | **Fix Addressables configurations** of the SDK's Addressables management window | yes |
-| `vslibrary` | **Virtuademy ▸ Advanced ▸ Update Visual Scripting library** of the SDK (**Update VS Library** before 2026.7), when the library lacks the SDK's types | no |
+| `vslibrary` | **Virtuademy ▸ Advanced ▸ Update Visual Scripting library** of the SDK (**Update VS Library** before 2027.1), when the library lacks the SDK's types | no |
 | `tmp` | TextMesh Pro's **Import TMP Essential Resources**, when they are missing; keeps the editor open until the import ends | no |
 | `check` | Changes nothing; reports | alone only |
 | `plan` | Changes nothing; logs what `run` would do (`[SetupCli] PLAN`) | alone only |
@@ -287,7 +287,7 @@ Unity -batchmode -nographics -projectPath <project> -logFile - -ignoreCompilerEr
     and deletes it. A pre-release target (`develop`) or a downgrade is not a step between released
     versions: the log points at the menu instead.
 - **The `vslibrary` step** calls `VisualScriptingSetupEditor.Setup()` of Virtuademy-SDK-Environments,
-  the **Virtuademy ▸ Advanced ▸ Update Visual Scripting library** menu item (**Update VS Library** before 2026.7), by reflection. It marks Visual Scripting as
+  the **Virtuademy ▸ Advanced ▸ Update Visual Scripting library** menu item (**Update VS Library** before 2027.1), by reflection. It marks Visual Scripting as
   used, resets its type options to the defaults, adds every type the project's
   `VisualScriptingCustomTypeCollector` assets list, saves the settings and rebuilds the units
   (`Assets/Unity.VisualScripting.Generated/.../UnitOptions.db`, 36 MB on a scratch project).
@@ -487,7 +487,7 @@ tenant, so neither a rename nor a tenant decommission moves it.
 Installers up to 1.x read the same files from `reflectis2023-public/PackageManager/`. That folder
 receives registry updates **up to and including 2026.6** — the version whose package set carries the
 `v2026.5 -> v2026.6` update routine, which moves a project to this installer — and is frozen after
-it. From 2026.7 on, only `spacspublic/sdkpackagesregistry/` is updated.
+it. From 2027.1 on, only `spacspublic/sdkpackagesregistry/` is updated.
 
 **The filenames are load-bearing**: the installer asks for exactly those names, so
 `PackageRegistry (1).json` is the same as not publishing.

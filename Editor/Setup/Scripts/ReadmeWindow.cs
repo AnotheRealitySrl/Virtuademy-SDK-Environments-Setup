@@ -69,7 +69,7 @@ namespace Virtuademy.SDK.Environments.Setup.Editor
 
             scroll.Add(Heading("Menu entries"));
             scroll.Add(MenuRow("Virtuademy > Setup project", "The setup window: checks this computer and project, installs and updates the SDK."));
-            scroll.Add(MenuRow("Virtuademy > Publish Environments", "Build your scenes and deploy them to your worlds. SDK versions before 2026.7 call it Addressables management."));
+            scroll.Add(MenuRow("Virtuademy > Publish Environments", "Build your scenes and deploy them to your worlds. SDK versions before 2027.1 call it Addressables management."));
             scroll.Add(MenuRow("Virtuademy > Update routines", "One entry per platform version step. The setup runs them when you move the project to a newer version; open one to see or redo its work."));
             scroll.Add(MenuRow("Virtuademy > Advanced", "Tools for those who drive each step by hand: all the setup checks on one page, the update of the Visual Scripting library, the IDs of the scene's placeholders, the Addressables settings the build relies on."));
             scroll.Add(MenuRow("Virtuademy > Readme", "This page."));
